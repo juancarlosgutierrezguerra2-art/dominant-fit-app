@@ -1,0 +1,6 @@
+git clone https://github.com/TU_USUARIO/dominant-fit-app.git
+cd dominant-fit-app
+cp -r /ruta/android-app .
+git add .
+git commit -m "Add Android prototype"
+git push
